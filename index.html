@@ -8,7 +8,54 @@
 </head>
 <body>
 
-<div class="calculator">
+<div clas<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAlpha Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calc-wrap">
+  <div class="calc">
+    <div class="calc-brand">CodeAlpha Calc</div>
+    <div class="calc-display">
+      <div class="calc-expr" id="expr"></div>
+      <div class="calc-result" id="result">0</div>
+    </div>
+    <div class="keypad">
+      <button class="btn btn-fn btn-ac" onclick="calc.clear()">AC</button>
+      <button class="btn btn-fn" onclick="calc.toggleSign()">+/−</button>
+      <button class="btn btn-fn" onclick="calc.percent()">%</button>
+      <button class="btn btn-op" onclick="calc.op('/')">÷</button>
+
+      <button class="btn btn-num" onclick="calc.digit('7')">7</button>
+      <button class="btn btn-num" onclick="calc.digit('8')">8</button>
+      <button class="btn btn-num" onclick="calc.digit('9')">9</button>
+      <button class="btn btn-op" onclick="calc.op('*')">×</button>
+
+      <button class="btn btn-num" onclick="calc.digit('4')">4</button>
+      <button class="btn btn-num" onclick="calc.digit('5')">5</button>
+      <button class="btn btn-num" onclick="calc.digit('6')">6</button>
+      <button class="btn btn-op" onclick="calc.op('-')">−</button>
+
+      <button class="btn btn-num" onclick="calc.digit('1')">1</button>
+      <button class="btn btn-num" onclick="calc.digit('2')">2</button>
+      <button class="btn btn-num" onclick="calc.digit('3')">3</button>
+      <button class="btn btn-op" onclick="calc.op('+')">+</button>
+
+      <button class="btn btn-num btn-zero" onclick="calc.digit('0')">0</button>
+      <button class="btn btn-num" onclick="calc.dot()">.</button>
+      <button class="btn btn-eq" onclick="calc.equals()">=</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>s="calculator">
 
     <h2>CodeAlpha Calculator</h2>
 
